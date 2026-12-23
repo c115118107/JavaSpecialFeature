@@ -29,7 +29,7 @@ https://youtu.be/-HyDPNrZ_78
 
 4. 結帳畫面：
 
-<img width="1197" height="818" alt="結帳畫面" src="https://github.com/user-attachments/assets/54188188-1964-4d7e-9362-9e6f6f82ab18
+<img width="1197" height="818" alt="結帳畫面" src="https://github.com/user-attachments/assets/54188188-1964-4d7e-9362-9e6f6f82ab18" />
  
 功能:
 ```
