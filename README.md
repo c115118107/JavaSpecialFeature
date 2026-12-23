@@ -16,7 +16,7 @@ https://youtu.be/-HyDPNrZ_78
 執行畫面
 
 1. 點餐主畫面：
-
+<img src="[https://hackmd.io/_uploads/B1TL7SF-Qe.png](https://hackmd.io/_uploads/B1TL7SF-Qe.png)" alt="主畫面" width="500">
 ![主畫面](https://hackmd.io/_uploads/B1TL7SF-Qe.png)
 
 ![主畫面2](https://hackmd.io/_uploads/H1EDXHKbXg.png)
