@@ -2,6 +2,7 @@
 title: README
 
 ---
+<img width="1195" height="823" alt="主畫面" src="https://github.com/user-attachments/assets/64ebdd87-8b86-457a-9b4f-85fb7a4edca0" />
 
 茶時光 TEA TIME－飲料點餐系統
 ```
