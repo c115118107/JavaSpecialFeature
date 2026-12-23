@@ -17,8 +17,9 @@ https://youtu.be/-HyDPNrZ_78
 
 1. 點餐主畫面:
 
-![image](https://hackmd.io/_uploads/ByialNFb7l.png)
-![image](https://hackmd.io/_uploads/rkd0gEKZmx.png)
+<img width="1195" height="823" alt="主畫面" src="https://github.com/user-attachments/assets/cb5fb43e-f6e3-4bea-906b-68b57e383065" />
+
+<img width="1200" height="821" alt="主畫面2" src="https://github.com/user-attachments/assets/2a5aa7d7-4293-4132-a0e7-6868a2ef139c" />
 2. 輸入錯誤時的提醒:
  
 ![image](https://hackmd.io/_uploads/ByWe-VKb7g.png)
