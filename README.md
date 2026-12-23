@@ -15,15 +15,23 @@ https://youtu.be/-HyDPNrZ_78
 
 執行畫面
 
-1. 點餐主畫面:圖片需要點開
-![主畫面](https://hackmd.io/_uploads/B1TL7SF-Qe.png)
-![主畫面2](https://hackmd.io/_uploads/H1EDXHKbXg.png)
-3. 輸入錯誤時的提醒:
-![][image](https://hackmd.io/_uploads/ByWe-VKb7g.png)
-![][image](https://hackmd.io/_uploads/BJOWZNtbmg.png)
+1. 點餐主畫面：
 
-4. 結帳畫面:
-![][image](https://hackmd.io/_uploads/rJ0zb4tZ7l.png)
+![主畫面](https://hackmd.io/_uploads/B1TL7SF-Qe.png)
+
+![主畫面2](https://hackmd.io/_uploads/H1EDXHKbXg.png)
+
+2. 輸入錯誤時的提醒：
+
+![輸入錯誤提醒1](https://hackmd.io/_uploads/ByWe-VKb7g.png)
+
+![輸入錯誤提醒2](https://hackmd.io/_uploads/BJOWZNtbmg.png)
+
+3. 結帳畫面：
+
+![結帳畫面](https://hackmd.io/_uploads/rJ0zb4tZ7l.png)
+
+功能：
 功能:
 ```
 
