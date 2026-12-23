@@ -16,9 +16,8 @@ https://youtu.be/-HyDPNrZ_78
 執行畫面
 
 1. 點餐主畫面:
-
-![image](https://hackmd.io/_uploads/ByialNFb7l.png)
-![image](https://hackmd.io/_uploads/rkd0gEKZmx.png)
+![主畫面](https://hackmd.io/_uploads/B1TL7SF-Qe.png)
+![主畫面2](https://hackmd.io/_uploads/H1EDXHKbXg.png)
 2. 輸入錯誤時的提醒:
  
 ![image](https://hackmd.io/_uploads/ByWe-VKb7g.png)
