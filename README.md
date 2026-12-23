@@ -31,7 +31,7 @@ https://youtu.be/-HyDPNrZ_78
 
 ![結帳畫面](https://hackmd.io/_uploads/rJ0zb4tZ7l.png)
 
-功能：
+
 功能:
 ```
 
