@@ -31,7 +31,6 @@ https://youtu.be/-HyDPNrZ_78
 
 <img width="1197" height="818" alt="結帳畫面" src="https://github.com/user-attachments/assets/54188188-1964-4d7e-9362-9e6f6f82ab18
  
-![image](https://hackmd.io/_uploads/rJ0zb4tZ7l.png)
 功能:
 ```
 
